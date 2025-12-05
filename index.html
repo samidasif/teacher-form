@@ -1,0 +1,30 @@
+<html lang="en"><head>
+    <title>teacher hiring form</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>Teacher Hiring For School</h1>
+    <br />
+    <form class="myform">
+      <input type="text" id="username" placeholder="Enter Your Name ...">
+      <input type="number" id="age" placeholder="Enter Your Age ...">
+      <input type="number" id="experience" placeholder="Enter Your Experience ...">
+      <input type="number" id="percentage" placeholder="Enter Last Qualification Percenatge ...">
+
+      <div class="gender-group">
+        <label> <input type="radio" name="gender" value="male"> Male </label>
+
+        <label>
+          <input type="radio" name="gender" value="female"> Female
+        </label>
+      </div>
+
+      <p id="output" class="output"></p>
+
+      <button onclick="calculate_criteria(event)" id="btn">Submit</button>
+    </form>
+
+    <script src="script.js"></script>
+  
+
+</body></html>
